@@ -1,0 +1,8 @@
+{
+  "name": "Expert Mama",
+  "description": "Expert Mama is Bangladesh's premier home service marketplace connecting households with verified 'Mamas' (experts) for cleaning, electrical, plumbing, and more. Features AI-powered problem diagnosis and a unified dashboard for both customers and vWorkers.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
